@@ -1,0 +1,22 @@
+{
+  "name": "Rayito de Sol",
+  "short_name": "Rayito de Sol",
+  "description": "Jarciería y limpieza en Granjas San Pablo de las Salinas: líquidos a granel, artículos de limpieza y plásticos.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#eaf6f1",
+  "theme_color": "#0e7c6b",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

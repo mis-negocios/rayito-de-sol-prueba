@@ -2389,7 +2389,6 @@ renderCart();
   }
   function intentar(){
     if (sono) return;
-    if (!badgeVisible()) { return; }
     var p = audio.play();
     if (p && p.then) {
       p.then(function(){ sono = true; quitar(); }).catch(function(){ /* Chrome aún no deja; se reintenta en el siguiente gesto */ });
